@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+analysis_output.txt
+analyze_data.py
+generate_report.py
